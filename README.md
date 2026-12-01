@@ -1,3 +1,5 @@
 # Посмотри в окно
 
-https://github.com/NazarVolkov/posmotri-v-okno-ad
+Проектная работа Яндекс Практикума: страница для поиска видео по городу и времени суток.
+
+https://github.com/xlSapphirelx/posmotri-v-okno-ad
